@@ -1,0 +1,6 @@
+{
+  "name": "Gêmeo Digital 3D — Mistura em Linha & Envase Premier",
+  "description": "Simulador espacial 3D interativo em sala limpa para o sistema de mistura proporcional em linha de sacarose (Premier) com tubulações sanitárias de 2 polegadas em aço inox 316L polido, conexões Tri-Clamp, IHM touchscreen e envasadora automática de bags de 2 L.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
